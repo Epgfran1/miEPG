@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<tv generator-info-name="miEPG 15/12/2026 10:56" generator-info-url="https://github.com/davidmuma/miEPG">
+<tv generator-info-name="miEPG 16/12/2026 06:43" generator-info-url="https://github.com/davidmuma/miEPG">
   <channel id="La 1  UHD 4k">
     <display-name>La 1  UHD 4k</display-name>
 		<icon src="https://media.tvup.cloud/canales/la1.png" />
@@ -12,32 +12,38 @@
     <display-name>https://media.tvup.cloud/canales/antena3.png</display-name>
 		<icon src="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/Antena%203.png" />
   </channel>
-	<programme start="20261215075000 +0100" stop="20261215103500 +0100" channel="La 1  UHD 4k">
+	<programme start="20261215075000 +0100" stop="20261215103700 +0100" channel="La 1  UHD 4k">
     <title>La hora de La 1: La hora de la actualidad T10 E247</title>
-    <desc>2026 | ⑯
+    <desc>2026 | ⑯ | ★6.0/10
 (Información,Informativo) Magazine matinal en el que se reúne información de actualidad.
 · País: España
 · Dirección: Miguel Román.</desc>
     <category>Información, Informativo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M24HP4385025" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M24HP4479823" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261215103500 +0100" stop="20261215145500 +0100" channel="La 1  UHD 4k">
+	<programme start="20261215103700 +0100" stop="20261215145500 +0100" channel="La 1  UHD 4k">
     <title>Mañaneros 360 T3 E82</title>
-    <desc>2026 | ⑯
+    <desc>2026 | ⑯ | ★6.0/10
 (Entretenimiento,Magacín) Mañaneros es el magacine matinal de entretenimiento de TVE, que recoge la actualidad con rigor y en tiempo real., de una manera ágil, amable e interactiva.
 · País: España
 · Dirección: Alberto Fructuoso, Joseba Gast, Juan Lopez-Pastor.
 · Productora: Belén Cruz.</desc>
     <category>Entretenimiento, Magacín</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTVEP4383283" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTVEP4479961" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261215145500 +0100" stop="20261215153000 +0100" channel="La 1  UHD 4k">
+	<programme start="20261215145500 +0100" stop="20261215153200 +0100" channel="La 1  UHD 4k">
     <title>Telediario 1</title>
     <desc>2014 | ★6.2/10
 (Información,Informativo) El noticiario audiovisual más veterano de la historia de la televisión en España. Alejandra Herranz hace un repaso diario a la actualidad general de España y el mundo, además de una sección dedicada al deporte.
@@ -50,7 +56,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215153000 +0100" stop="20261215153500 +0100" channel="La 1  UHD 4k">
+	<programme start="20261215153200 +0100" stop="20261215153700 +0100" channel="La 1  UHD 4k">
     <title>Deportes 1</title>
     <desc>2025 | TP | ★6.0/10
 (Deportes,Programa deportes) Actualidad deportiva diaria nacional e internacional.
@@ -65,7 +71,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215153500 +0100" stop="20261215154000 +0100" channel="La 1  UHD 4k">
+	<programme start="20261215153700 +0100" stop="20261215154000 +0100" channel="La 1  UHD 4k">
     <title>El tiempo</title>
     <desc>2014 | TP | ★6.2/10
 (Información,Meteorología) Información sobre la previsión meteorológica de TVE.
@@ -94,18 +100,21 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215155000 +0100" stop="20261215175000 +0100" channel="La 1  UHD 4k">
+	<programme start="20261215155000 +0100" stop="20261215175800 +0100" channel="La 1  UHD 4k">
     <title>Directo al grano T3 E247</title>
-    <desc>2026 | ⑯
+    <desc>2026 | ⑯ | ★2.0/10
 (Entretenimiento,Magacín) Magacín conducido por Marta Flich y Gonzalo Miró que comenta la actualidad e intenta explicar de forma sencilla lo que ocurre, con rigor, claridad y dinamismo.
 · País: España</desc>
     <category>Entretenimiento, Magacín</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTVEP4383285" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTVEP4479963" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
+		<star-rating system="ES">
+			<value>2.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261215175000 +0100" stop="20261215184000 +0100" channel="La 1  UHD 4k">
+	<programme start="20261215175800 +0100" stop="20261215184600 +0100" channel="La 1  UHD 4k">
     <title>Valle Salvaje T4 E125</title>
     <desc>2026 | ⑫
 (Series,Telenovela) Adriana, una joven de 20 años, viaja de Madrid a Asturias tras descubrir que su matrimonio con un desconocido fue concertado en secreto y debe ir a buscarlo a casa de su tía. Allí será obligada a trabajar como criada.
@@ -113,32 +122,34 @@
 · Reparto: Rocío Suárez de Puga, Manuela Velasco, José Manuel Seda, Marina Sabadell, Mari Paz Sayago, Chechu Salgado.
 · Productora: Bambú Producciones.</desc>
     <category>Series, Telenovela</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTVEP4314916" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
 	</programme>
-	<programme start="20261215184000 +0100" stop="20261215194500 +0100" channel="La 1  UHD 4k">
+	<programme start="20261215184600 +0100" stop="20261215194500 +0100" channel="La 1  UHD 4k">
     <title>La Promesa T1 E969</title>
     <desc>2023 | ⑫
 (Series,Drama) En 1913, una mujer, una venganza y una gran historia de amor.
 · País: España</desc>
     <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTVEP2162814" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTVEP4479948" />
 		<rating system="ES">
 			<value>12</value>
 		</rating>
 	</programme>
 	<programme start="20261215194500 +0100" stop="20261215202500 +0100" channel="La 1  UHD 4k">
     <title>Malas lenguas T3 E521</title>
-    <desc>2026 | ⑯
+    <desc>2026 | ⑯ | ★2.0/10
 (Entretenimiento,Magacín) Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
 · País: España</desc>
     <category>Entretenimiento, Magacín</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTVEP4387639" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTVEP4479950" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
+		<star-rating system="ES">
+			<value>2.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261215202500 +0100" stop="20261215205000 +0100" channel="La 1  UHD 4k">
     <title>Aquí la Tierra T15 E906</title>
@@ -146,14 +157,14 @@
 (Entretenimiento,Magacín) Magacine de naturaleza e información meteorológica.
 · País: España</desc>
     <category>Entretenimiento, Magacín</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTVEP4338882" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTVEP4479944" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 	</programme>
 	<programme start="20261215205000 +0100" stop="20261215225000 +0100" channel="La 1  UHD 4k">
     <title>DIRECTO Dieciseisavos: Zaragoza - Barcelona T26/27</title>
-    <desc>Copa del Rey Mapfre | 2026 | TP | ★7.4/10
+    <desc>Copa del Rey Mapfre | 2026 | TP | ★8.0/10
 (Deportes,Fútbol) Partido de los dieciseisavos de final de la Copa del Rey entre Zaragoza y Barcelona.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -162,7 +173,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>7.4/10</value>
+			<value>8.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261215225000 +0100" stop="20261216000500 +0100" channel="La 1  UHD 4k">
@@ -172,7 +183,7 @@
 · País: España
 · Guion: Miguel Ángel Hernández Arango.</desc>
     <category>Entretenimiento, Variedades</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTVEP4445969" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MTVEP4479946" />
 		<rating system="ES">
 			<value>7</value>
 		</rating>
@@ -192,19 +203,7 @@
 			<value>7.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261216012000 +0100" stop="20261216014000 +0100" channel="La 1  UHD 4k">
-    <title>Making of Desposados</title>
-    <desc>2026 | ⑯
-(Documentales,Documental) "Making of" del largometraje "Desposados", dirigido por Vicente Villanueva y que cuenta con la presencia de intérpretes como Pablo Chiapella, Adrián Lastra, Salva Reina o Cristina Castaño.
-· Dirección: Vicente Villanueva.
-· Reparto: Adrián Lastra, Salva Reina.</desc>
-    <category>Documentales, Documental</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4475503" />
-		<rating system="ES">
-			<value>16</value>
-		</rating>
-	</programme>
-	<programme start="20261216014000 +0100" stop="20261216043500 +0100" channel="La 1  UHD 4k">
+	<programme start="20261216012000 +0100" stop="20261216041500 +0100" channel="La 1  UHD 4k">
     <title>La noche en 24 horas</title>
     <desc>2018 | ★6.2/10
 (Información,Informativo) Informativo diario nocturno presentado por Marc Sala que ofrece un análisis profundo y plural de la actualidad de la jornada.
@@ -217,6 +216,18 @@
 		<star-rating system="ES">
 			<value>6.2/10</value>
 		</star-rating>
+	</programme>
+	<programme start="20261216041500 +0100" stop="20261216043500 +0100" channel="La 1  UHD 4k">
+    <title>Making of Desposados</title>
+    <desc>2026 | ⑯
+(Documentales,Documental) "Making of" del largometraje "Desposados", dirigido por Vicente Villanueva y que cuenta con la presencia de intérpretes como Pablo Chiapella, Adrián Lastra, Salva Reina o Cristina Castaño.
+· Dirección: Vicente Villanueva.
+· Reparto: Adrián Lastra, Salva Reina.</desc>
+    <category>Documentales, Documental</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4475503" />
+		<rating system="ES">
+			<value>16</value>
+		</rating>
 	</programme>
 	<programme start="20261216043500 +0100" stop="20261216060000 +0100" channel="La 1  UHD 4k">
     <title>Noticias 24H</title>
@@ -367,7 +378,7 @@
 	</programme>
 	<programme start="20261216183500 +0100" stop="20261216193500 +0100" channel="La 1  UHD 4k">
     <title>La Promesa T1</title>
-    <desc>2023 | ⑫ | ★6.8/10
+    <desc>2023 | ⑫ | ★6.6/10
 (Series,Drama) En 1913, una mujer, una venganza y una gran historia de amor.
 · País: España
 · Dirección: Miguel Conde.
@@ -380,7 +391,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.8/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261216193500 +0100" stop="20261216202500 +0100" channel="La 1  UHD 4k">
@@ -445,13 +456,13 @@
 	<programme start="20261216215500 +0100" stop="20261216231500 +0100" channel="La 1  UHD 4k">
     <title>La revuelta T3</title>
     <desc>2026 | ⑫ | ★6.6/10
-(Entretenimiento,Entrevista) David Broncano conduce La revuelta, un programa de atípicas entrevistas a famosos.
+(Entretenimiento,Late Night) David Broncano conduce La revuelta, un programa de atípicas entrevistas a famosos.
 · País: España
 · Presenta: David Broncano.
 · Dirección: David Broncano.
 · Reparto: Ricardo Castella.
 · Productora: Lydia Cerrudo.</desc>
-    <category>Entretenimiento, Entrevista</category>
+    <category>Entretenimiento, Late Night</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4385109" />
 		<rating system="ES">
 			<value>12</value>
@@ -1796,7 +1807,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215073200 +0100" stop="20261215075500 +0100" channel="La 2  Full HD ">
+	<programme start="20261215073200 +0100" stop="20261215075800 +0100" channel="La 2  Full HD ">
     <title>La carrera por la vida: Defensas</title>
     <desc>2015 | TP | ★5.8/10
 (Documentales,Naturaleza) Algunos dan grandes zancadas y tienen afilados colmillos, otros usan venenos y trucos, pero lo que todos los depredadores tienen en común es que están bien equipados para sobrevivir.
@@ -1812,12 +1823,14 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215075500 +0100" stop="20261215084500 +0100" channel="La 2  Full HD ">
+	<programme start="20261215075800 +0100" stop="20261215084700 +0100" channel="La 2  Full HD ">
     <title>De parque en parque: Parque Nacional del Teide</title>
     <desc>2022 | TP | ★6.0/10
-(Documentales,Naturaleza) El parque debe su formación a unas erupciones volcánicas producidas hace millones de años.</desc>
+(Documentales,Naturaleza) El parque debe su formación a unas erupciones volcánicas producidas hace millones de años.
+· País: España
+· Productora: Radio Televisión Española (RTVE), Nubla Films, Tarabilla 97.</desc>
     <category>Documentales, Naturaleza</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P2067678" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P2075214" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -1825,7 +1838,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215084500 +0100" stop="20261215093000 +0100" channel="La 2  Full HD ">
+	<programme start="20261215084700 +0100" stop="20261215092900 +0100" channel="La 2  Full HD ">
     <title>Agrosfera T26 E820</title>
     <desc>2025 | TP
 (Entretenimiento,Magacín) "Agrosfera" lleva la actualidad del campo y el mar a agricultores, ganaderos, pescadores y habitantes del medio rural.
@@ -1836,7 +1849,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261215093000 +0100" stop="20261215095500 +0100" channel="La 2  Full HD ">
+	<programme start="20261215092900 +0100" stop="20261215095600 +0100" channel="La 2  Full HD ">
     <title>Aquí hay trabajo</title>
     <desc>TP | ★6.2/10
 (Información,Magacín) Programa de empleo al alcance de los telespectadores que pueden no sólo conseguir un empleo, sino tener una completa visión del complejo mundo del trabajo.
@@ -1853,7 +1866,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215095500 +0100" stop="20261215105500 +0100" channel="La 2  Full HD ">
+	<programme start="20261215095600 +0100" stop="20261215105500 +0100" channel="La 2  Full HD ">
     <title>La aventura del saber</title>
     <desc>2025 | TP | ★6.0/10
 (Cultural/Educativo,Programa cultural) Entrevistas y series documentales educativas sobre cultura y sociedad.
@@ -1869,7 +1882,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215105500 +0100" stop="20261215111500 +0100" channel="La 2  Full HD ">
+	<programme start="20261215105500 +0100" stop="20261215111800 +0100" channel="La 2  Full HD ">
     <title>Zoom tendencias</title>
     <desc>2017 | TP | ★6.0/10
 (Ocio y Aficiones,Ocio y cultura) Espacio semanal dedicado a destacar y analizar el estilo de vida actual proponiendo reportajes de interiorismo, moda, restauración o cosmética. Aquellas tendencias que marcan la forma de ser hoy en día, serán tratadas en el programa.
@@ -1884,12 +1897,14 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215111500 +0100" stop="20261215121000 +0100" channel="La 2  Full HD ">
+	<programme start="20261215111800 +0100" stop="20261215121000 +0100" channel="La 2  Full HD ">
     <title>Un país para comérselo: Burgos, raíces</title>
     <desc>2013 | TP | ★5.0/10
-(Documentales,Gastronomía) En esta ocasión Ana Duato visita la ciudad de Burgos conocida por sus yacimientos.</desc>
+(Documentales,Gastronomía) En esta ocasión Ana Duato visita la ciudad de Burgos conocida por sus yacimientos.
+· País: España
+· Dirección: Irene Arzuaga, Juan Echanove.</desc>
     <category>Documentales, Gastronomía</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P1114079" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P1119345" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -1897,7 +1912,7 @@
 			<value>5.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215121000 +0100" stop="20261215133500 +0100" channel="La 2  Full HD ">
+	<programme start="20261215121000 +0100" stop="20261215134000 +0100" channel="La 2  Full HD ">
     <title>Plomo sobre Dallas</title>
     <desc>1970 | ⑫ | ★6.0/10
 (Cine,Oeste) Un forastero llega a Townstone, pueblo arrasado por el tren, y busca un rancho misterioso cuyo secreto los vecinos intentan ocultar.
@@ -1916,41 +1931,54 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215133500 +0100" stop="20261215143500 +0100" channel="La 2  Full HD ">
+	<programme start="20261215134000 +0100" stop="20261215143700 +0100" channel="La 2  Full HD ">
     <title>El cazador T8 E163</title>
     <desc>2023 | TP
-(Entretenimiento,Concurso) Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.</desc>
+(Entretenimiento,Concurso) Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
+· País: España
+· Presenta: Rodrigo Vázquez.
+· Productora: Mediacrest, Radio Televisión Española (RTVE).</desc>
     <category>Entretenimiento, Concurso</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P2070065" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P2173074" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261215143500 +0100" stop="20261215153500 +0100" channel="La 2  Full HD ">
+	<programme start="20261215143700 +0100" stop="20261215153600 +0100" channel="La 2  Full HD ">
     <title>El cazador T8 E164</title>
     <desc>2023 | TP
-(Entretenimiento,Concurso) Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.</desc>
+(Entretenimiento,Concurso) Cuatro concursantes anónimos unirán sus conocimientos para ganar al 'cazador'.
+· País: España
+· Presenta: Rodrigo Vázquez.
+· Productora: Mediacrest, Radio Televisión Española (RTVE).</desc>
     <category>Entretenimiento, Concurso</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P2070065" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P2174014" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261215153500 +0100" stop="20261215162500 +0100" channel="La 2  Full HD ">
+	<programme start="20261215153600 +0100" stop="20261215162800 +0100" channel="La 2  Full HD ">
     <title>Saber y ganar T30 E683</title>
     <desc>2026 | TP
-(Entretenimiento,Concurso) Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental. Concursantes: SILVIA PASCUAL, JESÚS LABORDA, RAÚL MOYA.</desc>
+(Entretenimiento,Concurso) Programa concurso diario en el que tres participantes demuestran sus conocimientos y su agilidad mental. Concursantes: SILVIA PASCUAL, JESÚS LABORDA, RAÚL MOYA.
+· País: España
+· Dirección: Abigail Schaaff.</desc>
     <category>Entretenimiento, Concurso</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4400076" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4479882" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261215162500 +0100" stop="20261215172500 +0100" channel="La 2  Full HD ">
+	<programme start="20261215162800 +0100" stop="20261215172600 +0100" channel="La 2  Full HD ">
     <title>Eslovenia salvaje</title>
     <desc>2021 | TP | ★6.2/10
-(Documentales,Naturaleza) Eslovenia es una pequeña nación verde situada en el corazón de Europa, cuya diversidad geográfica ha dado lugar a una gran abundancia de fauna y flora.</desc>
+(Documentales,Naturaleza) Eslovenia es una pequeña nación verde situada en el corazón de Europa, cuya diversidad geográfica ha dado lugar a una gran abundancia de fauna y flora.
+· País: Eslovenia
+· Dirección: Matej Vranic.
+· Reparto: Jure Longyka, Michael Manske.
+· Productora: Windrose Pictures, Fotokom.</desc>
     <category>Documentales, Naturaleza</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P3911016" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -1958,12 +1986,14 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215172500 +0100" stop="20261215175000 +0100" channel="La 2  Full HD ">
+	<programme start="20261215172600 +0100" stop="20261215175200 +0100" channel="La 2  Full HD ">
     <title>La carrera por la vida: La carrera a ras de suelo: La mantis</title>
     <desc>2015 | TP | ★6.0/10
-(Documentales,Naturaleza) En este episodio analizamos la carrera por la vida a una pequeña escala, que no por pequeña es menos competitiva ni menos cruel. Los insectos reptan por el suelo, saltan y cantan en los árboles y zumban y bailan por el aire.</desc>
+(Documentales,Naturaleza) En este episodio analizamos la carrera por la vida a una pequeña escala, que no por pequeña es menos competitiva ni menos cruel. Los insectos reptan por el suelo, saltan y cantan en los árboles y zumban y bailan por el aire.
+· País: Estados Unidos y República Checa
+· Dirección: Max Serio, Bettina Dalton.</desc>
     <category>Documentales, Naturaleza</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P1276141" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P1283752" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -1971,22 +2001,29 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215175000 +0100" stop="20261215194500 +0100" channel="La 2  Full HD ">
+	<programme start="20261215175200 +0100" stop="20261215195000 +0100" channel="La 2  Full HD ">
     <title>Malas lenguas T3 E521</title>
-    <desc>2026 | ⑯
-(Entretenimiento,Magacín) Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.</desc>
+    <desc>2026 | ⑯ | ★2.0/10
+(Entretenimiento,Magacín) Jesús Cintora presenta este magacín de actualidad, en el que, con humor, se desmontan bulos que circulan en los medios de comunicación y las redes sociales.
+· País: España</desc>
     <category>Entretenimiento, Magacín</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4387639" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4479890" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
+		<star-rating system="ES">
+			<value>2.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261215194500 +0100" stop="20261215202500 +0100" channel="La 2  Full HD ">
+	<programme start="20261215195000 +0100" stop="20261215202500 +0100" channel="La 2  Full HD ">
     <title>Sukha T2 E167</title>
     <desc>2026 | TP
-(Ocio y Aficiones,Salud y bienestar) Programa cultural y divulgativo SUKHA.</desc>
+(Ocio y Aficiones,Salud y bienestar) Programa cultural y divulgativo SUKHA.
+· País: España
+· Dirección: Miguel Alarte, Carmen Bergado.
+· Productora: Miguel Prieto.</desc>
     <category>Ocio y Aficiones, Salud y bienestar</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4400082" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4479884" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -2028,9 +2065,13 @@
 	<programme start="20261215213000 +0100" stop="20261215220000 +0100" channel="La 2  Full HD ">
     <title>Cifras y letras T3 E158</title>
     <desc>2025 | TP | ★5.8/10
-(Entretenimiento,Concurso) Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.</desc>
+(Entretenimiento,Concurso) Concurso cuyas pruebas deben superarse jugando con cifras y letras y donde, en cada entrega, los concursantes luchan por llevarse el bote acumulado. Presentado por Aitor Albizua, acompañado por los expertos Elena Herraiz y David Calle.
+· País: España
+· Presenta: Aitor Albizua.
+· Dirección: Alfredo Alcelay, Mikel Ciganda.
+· Productora: Radio Televisión Española (RTVE), Juan Carlos Zaldívar.</desc>
     <category>Entretenimiento, Concurso</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4113237" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4290738" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -2041,17 +2082,33 @@
 	<programme start="20261215220000 +0100" stop="20261215223500 +0100" channel="La 2  Full HD ">
     <title>Cifras y letras T4 E575</title>
     <desc>2026 | TP
-(Entretenimiento,Concurso) En la entrega de hoy, las cifras y las letras vuelven a ser las protagonistas. Dos concursantes se enfrentarán entre sí para superar en puntos a su rival, tras una primera ronda y cuatro intensos duelos.</desc>
+(Entretenimiento,Concurso) En la entrega de hoy, las cifras y las letras vuelven a ser las protagonistas. Dos concursantes se enfrentarán entre sí para superar en puntos a su rival, tras una primera ronda y cuatro intensos duelos.
+· País: España
+· Dirección: Alfredo Alcelay, Mikel Ciganda.
+· Productora: Juan Carlos Zaldívar.</desc>
     <category>Entretenimiento, Concurso</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4397167" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4479886" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 	</programme>
 	<programme start="20261215223500 +0100" stop="20261216003000 +0100" channel="La 2  Full HD ">
     <title>Versión española</title>
-    <desc>(Cine) Explora una amplia selección de películas en Movistar Plus, desde los últimos estrenos hasta clásicos del cine y títulos imprescindibles.</desc>
-    <category>Cine</category>
+    <desc>1998 | ⑦ | ★6.0/10
+(Cine,Programa de cine) Programa de promoción del cine español con la proyección de una película y un coloquio.
+· País: España
+· Presenta: Cayetana Guillén Cuervo.
+· Dirección: Félix Piñuela.
+· Producción: Jesús Manrique.
+· Productora: Televisión Española (TVE).</desc>
+    <category>Cine, Programa de cine</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P518510" />
+		<rating system="ES">
+			<value>7</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261216003000 +0100" stop="20261216015000 +0100" channel="La 2  Full HD ">
     <title>Gaza mon amour</title>
@@ -2076,9 +2133,10 @@
 	<programme start="20261216015000 +0100" stop="20261216021500 +0100" channel="La 2  Full HD ">
     <title>Conciertos de Radio-3 T28</title>
     <desc>Versiones invierno 2 | 2026 | ⑦
-(Música,Concierto) Actuaciones del más actual panorama musical al margen de las listas de ventas.</desc>
+(Música,Concierto) Actuaciones del más actual panorama musical al margen de las listas de ventas.
+· País: España</desc>
     <category>Música, Concierto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4133217" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4479888" />
 		<rating system="ES">
 			<value>7</value>
 		</rating>
@@ -2086,8 +2144,14 @@
 	<programme start="20261216021500 +0100" stop="20261216034500 +0100" channel="La 2  Full HD ">
     <title>Pequeña flor</title>
     <desc>2022 | ⑯
-(Cine,Comedia) José y Lucie viven juntos un hermoso matrimonio. Cuando llega el aburrimiento, Lucie acude a un terapeuta para salvar su matrimonio, mientras su marido va a ver a Jean-Claude, su vecino.</desc>
+(Cine,Comedia) José y Lucie viven juntos un hermoso matrimonio. Cuando llega el aburrimiento, Lucie acude a un terapeuta para salvar su matrimonio, mientras su marido va a ver a Jean-Claude, su vecino.
+· País: Argentina, Bélgica y Francia
+· Dirección: Santiago Mitre.
+· Reparto: Jean-Luc Piraux, Melvil Poupaud, Eva Zayas Brito Cornet, Calypso Roure, Amapola Golzman, Luca Denti, Violeta Osorio Ramirez, Thierry Robert.
+· Guion: Mariano Llinás.
+· Productora: Didar Domehri, Région Auvergne-Rhône-Alpes, Tax Shelter de Movie Tax Invest.</desc>
     <category>Cine, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P4479896" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
@@ -2100,6 +2164,7 @@
 · Dirección: Andrea Gómez.
 · Guion: Andrea Gómez.</desc>
     <category>Documentales, Sociedad</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P3316873" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -2110,9 +2175,11 @@
 	<programme start="20261216044000 +0100" stop="20261216052000 +0100" channel="La 2  Full HD ">
     <title>Un país para comérselo: Asturias azul y verde</title>
     <desc>TP | ★5.2/10
-(Documentales,Gastronomía) Ana Duato se calza el vestido de neopreno para sumergirse en las aguas del Cantábrico en busca de ostras. La actriz visita Asturias para degustar platos y bebidas típicos de la región.</desc>
+(Documentales,Gastronomía) Ana Duato se calza el vestido de neopreno para sumergirse en las aguas del Cantábrico en busca de ostras. La actriz visita Asturias para degustar platos y bebidas típicos de la región.
+· País: España
+· Dirección: Irene Arzuaga, Juan Echanove.</desc>
     <category>Documentales, Gastronomía</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P1114079" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P1118290" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -2413,6 +2480,7 @@
 · Presenta: David Attenborough.
 · Producción: Elizabeth White.</desc>
     <category>Documentales, Naturaleza</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P2125202" />
 		<rating system="ES">
 			<value>7</value>
 		</rating>
@@ -2427,6 +2495,7 @@
 · País: Estados Unidos
 · Productora: National Geographic.</desc>
     <category>Documentales, Naturaleza</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P1742659" />
 		<rating system="ES">
 			<value>7</value>
 		</rating>
@@ -2451,9 +2520,13 @@
 	</programme>
 	<programme start="20261216194500 +0100" stop="20261216210000 +0100" channel="La 2  Full HD ">
     <title>Gala Anual del Comité Olímpico Español</title>
-    <desc>2026
-(Entretenimiento) Homenaje a personas y entidades que contribuyen al deporte olímpico español.</desc>
+    <desc>2026 | TP
+(Entretenimiento) Homenaje a personas y entidades que contribuyen al deporte olímpico español.
+· País: España</desc>
     <category>Entretenimiento</category>
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
 	</programme>
 	<programme start="20261216210000 +0100" stop="20261216213500 +0100" channel="La 2  Full HD ">
     <title>Trivial Pursuit T1</title>
@@ -2509,9 +2582,12 @@
 	<programme start="20261216223500 +0100" stop="20261216233500 +0100" channel="La 2  Full HD ">
     <title>Ingeniería Romana: Acueductos I</title>
     <desc>2015 | TP | ★6.8/10
-(Documentales,Ciencia tecnología) Análisis de la construcción por parte de ingenieros romanos de la red de acueductos.</desc>
+(Documentales,Ciencia tecnología) Análisis de la construcción por parte de ingenieros romanos de la red de acueductos.
+· País: España
+· Dirección: Jose Muñiz-Javier.
+· Productora: Radio Televisión Española (RTVE).</desc>
     <category>Documentales, Ciencia tecnología</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P1241846" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P1241849" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -2522,9 +2598,13 @@
 	<programme start="20261216233500 +0100" stop="20261217002500 +0100" channel="La 2  Full HD ">
     <title>Ingeniería Romana T1</title>
     <desc>Acueductos II | 2024 | TP | ★5.8/10
-(Cultural/Educativo,Programa cultural) Análisis de la construcción por parte de ingenieros romanos de la red de acueductos.</desc>
+(Cultural/Educativo,Programa cultural) Análisis de la construcción por parte de ingenieros romanos de la red de acueductos.
+· País: España
+· Presenta: Isaac Moreno.
+· Dirección: José Antonio Muñiz, Javier Téllez.
+· Productora: Radio Televisión Española (RTVE).</desc>
     <category>Cultural/Educativo, Programa cultural</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P1241846" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MLA2P3282537" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -4976,7 +5056,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215085500 +0100" stop="20261215132000 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
+	<programme start="20261215085500 +0100" stop="20261215132700 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
     <title>Espejo Público T21 E4919</title>
     <desc>2026 | ⑯
 (Entretenimiento,Magacín) Magacín matinal con información de actualidad y reportajes de sociedad.
@@ -4987,7 +5067,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261215132000 +0100" stop="20261215134500 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
+	<programme start="20261215132700 +0100" stop="20261215135400 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
     <title>Cocina abierta de Karlos Arguiñano T16 E3234</title>
     <desc>2026 | TP
 (Ocio y Aficiones,Cocina) El famoso cocinero Karlos Arguiñano abre las puertas de su cocina. Por el programa pasan conocidos colaboradores como Eva Arguiñano, Martín Berasategui, Ainhoa Sánchez y Joseba Arguiñano, entre otros.
@@ -4998,7 +5078,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261215134500 +0100" stop="20261215150000 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
+	<programme start="20261215135400 +0100" stop="20261215145800 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
     <title>La ruleta de la suerte T2026 E4843</title>
     <desc>2026 | TP
 (Entretenimiento,Concurso) Concurso en el que los participantes hacen girar una ruleta para obtener premios.
@@ -5009,7 +5089,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261215150000 +0100" stop="20261215153000 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
+	<programme start="20261215145800 +0100" stop="20261215152800 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
     <title>Antena 3 Noticias 1</title>
     <desc>★6.6/10
 (Información,Informativo) Informativo que se emite cada mediodía, de lunes a viernes, y que presenta las noticias más relevantes que han ocurrido a lo largo de la jornada de la mano de Sandra Golpe.
@@ -5021,7 +5101,7 @@
 			<value>6.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215153000 +0100" stop="20261215153500 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
+	<programme start="20261215152800 +0100" stop="20261215153500 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
     <title>Deportes 1</title>
     <desc>2013 | ★6.0/10
 (Información,Deportes) Espacio de mediodía de Antena 3 dedicado a la información deportiva, presentado por Rocío Martínez, Alba Dueñas y Angie Rigueiro. Un repaso a los resultados deportivos de la jornada en el ámbito nacional e internacional.
@@ -5033,7 +5113,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215153500 +0100" stop="20261215154000 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
+	<programme start="20261215153500 +0100" stop="20261215154900 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
     <title>Al detalle T1 E355</title>
     <desc>2026 | ⑫
 (Información,Informativo) Espacio informativo dedicado al análisis en profundidad de temas de interés para la sociedad y cuestiones relevantes de la actualidad.
@@ -5044,7 +5124,7 @@
 			<value>12</value>
 		</rating>
 	</programme>
-	<programme start="20261215154000 +0100" stop="20261215154500 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
+	<programme start="20261215154900 +0100" stop="20261215155400 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
     <title>Tu tiempo con Roberto Brasero</title>
     <desc>★6.2/10
 (Información,Meteorología) Tras el informativo, Roberto Brasero presenta este espacio que ofrece al espectador una información meteorológica cercana y directa, así como todos los aspectos que afectan al medio ambiente del planeta.
@@ -5056,7 +5136,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261215154500 +0100" stop="20261215170000 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
+	<programme start="20261215155400 +0100" stop="20261215170000 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
     <title>Sueños de libertad T1 E710</title>
     <desc>2024 | ⑫
 (Series,Drama) Begoña Montes es una mujer atrapada en un matrimonio abusivo que busca la libertad para ella y su hijastra. Pero la España de 1958 no promete grandes oportunidades para una mujer sola.
@@ -5405,8 +5485,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261216214500 +0100" stop="20261216230000 +0100" channel="https://media.tvup.cloud/canales/antena3.png">
-    <title>El hormiguero T21 E2421</title>
-    <desc>2026 | ⑫
+    <title>El hormiguero T21</title>
+    <desc>Pablo Alborán | 2026 | ⑫
 (Entretenimiento,Humor) Programa que mezcla la ciencia, la música y la política con el humor.
 · País: España</desc>
     <category>Entretenimiento, Humor</category>
